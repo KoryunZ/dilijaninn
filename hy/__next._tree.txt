@@ -1,0 +1,8 @@
+:HL["/dilijaninn/_next/static/chunks/3wcu6rha2ldem.css","style"]
+:HL["/dilijaninn/_next/static/chunks/44hyu811o_3x2.css","style"]
+:HL["/dilijaninn/_next/static/chunks/3o3euxxnnmsx3.css","style"]
+:HC["/",""]
+:HL["/dilijaninn/_next/static/chunks/2jk1taz_x-urq.css","style"]
+2:[["children",{"s":"__PAGE__","h":128}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"hy","s":[]},"h":131120,"c":"$Q2"}]]
+0:{"b":"tX2RM-5ck8WKuljAfBpkn","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

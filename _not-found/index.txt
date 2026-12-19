@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+3:"/dilijaninn/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+8:I[97367,["$3"],"OutletBoundary"]
+9:"$Sreact.suspense"
+b:"ViewportBoundary"
+c:I[97367,["$3"],"$b"]
+e:"MetadataBoundary"
+f:I[97367,["$3"],"$e"]
+11:I[68027,[],"default",1]
+:HL["/dilijaninn/_next/static/chunks/3wcu6rha2ldem.css","style"]
+:HL["/dilijaninn/brand/logo.png","image"]
+6:X
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[null,null,["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]]}],"p":false,"v":null}}]]
+2:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/dilijaninn/_next/static/chunks/3wcu6rha2ldem.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/dilijaninn/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"tone-gorge HS70Aa_page","children":["$","main",null,{"className":"container HS70Aa_main","children":[["$","img",null,{"className":"HS70Aa_logo","src":"/dilijaninn/brand/logo.png","alt":"Dilijan Inn","width":428,"height":205}],["$","ul",null,{"className":"HS70Aa_list","children":[["$","li","hy",{"lang":"hy","children":[["$","h1",null,{"className":"h3","children":"Այս էջը գոյություն չունի"}],["$","p",null,{"children":"Հնարավոր է՝ հասցեն սխալ է մուտքագրված, կամ էջը տեղափոխվել է։"}],["$","a",null,{"className":"link","href":"/dilijaninn/hy/","children":"Գլխավոր էջ"}]]}],["$","li","ru",{"lang":"ru","children":[["$","h1",null,{"className":"h3","children":"Такой страницы нет"}],["$","p",null,{"children":"Возможно, в адресе опечатка или страницу перенесли."}],["$","a",null,{"className":"link","href":"/dilijaninn/ru/","children":"На главную"}]]}],["$","li","en",{"lang":"en","children":[["$","h1",null,{"className":"h3","children":"This page does not exist"}],["$","p",null,{"children":"The address may be mistyped, or the page was moved."}],["$","a",null,{"className":"link","href":"/dilijaninn/en/","children":"Go to the home page"}]]}]]}]]}]}]}]]}],"p":false,"v":null},"c":"$Q2"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$Lc",null,{"children":"$Ld"}],["$","$Lf",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$9",null,{"name":"Next.Metadata","children":"$L10"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$11",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"tX2RM-5ck8WKuljAfBpkn"}
+6:C
+d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+12:I[27201,["$3"],"IconMark"]
+a:null
+10:[["$","title","0",{"children":"Page not found | Dilijan Inn, redesign concept"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}],["$","link","2",{"rel":"icon","href":"/dilijaninn/icon.png?icon.3d5w6wcqg5ho-.png","sizes":"512x512","type":"image/png"}],["$","$L12","3",{}]]

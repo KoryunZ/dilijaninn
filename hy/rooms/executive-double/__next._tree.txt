@@ -1,0 +1,10 @@
+:HL["/dilijaninn/_next/static/chunks/3wcu6rha2ldem.css","style"]
+:HL["/dilijaninn/_next/static/chunks/44hyu811o_3x2.css","style"]
+:HL["/dilijaninn/_next/static/chunks/3o3euxxnnmsx3.css","style"]
+:HC["/",""]
+:HL["/dilijaninn/img/executive-1-1600.webp","image",{"imageSrcSet":"/dilijaninn/img/executive-1-640.webp 640w, /dilijaninn/img/executive-1-1024.webp 1024w, /dilijaninn/img/executive-1-1600.webp 1600w","imageSizes":"100vw","fetchPriority":"high"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"executive-double","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"rooms","h":262208,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"hy","s":[]},"h":393264,"c":"$Q2"}]]
+0:{"b":"tX2RM-5ck8WKuljAfBpkn","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

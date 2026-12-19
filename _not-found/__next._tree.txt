@@ -1,0 +1,5 @@
+:HL["/dilijaninn/_next/static/chunks/3wcu6rha2ldem.css","style"]
+:HL["/dilijaninn/brand/logo.png","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"tX2RM-5ck8WKuljAfBpkn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
